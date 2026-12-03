@@ -47,7 +47,8 @@ Webカメラの映像から顔を検出し、リアルタイムで「笑顔度�
 ├── style.css                # スタイルシート（ステージ・ミラー反転・コントロールUI）
 ├── app.js                   # カメラ制御・モデルキャッシュ・MediaPipe & ONNX推論ループ
 ├── smile_detector 2.onnx    # 学習済み笑顔判定モデル（Web推論用）
-└── train_smile_detector.py  # モデル学習・ONNXエクスポート用スクリプト
+├── train_smile_detector.py  # モデル学習・ONNXエクスポート用スクリプト
+└── LICENSE                  # MIT License
 ```
 
 ## 技術スタック・モデル仕様
